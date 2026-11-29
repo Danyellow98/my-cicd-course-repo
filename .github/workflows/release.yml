@@ -28,7 +28,7 @@ jobs:
 
 
       - name: Run tests
-        run: pytest
+        run: python -m pytest
 
       - name: Run security scan
         run: bandit -r security_examples -f txt
